@@ -62,6 +62,10 @@ ifeq ($(AUDIO_FEATURE_ENABLED_AGM_HIDL),true)
     $(call soong_config_set,qtiaudio,feature_agm_hidl,true)
 endif
 
+ifeq ($(AUDIO_FEATURE_ENABLED_AGM_HIDL),true)
+    $(call soong_config_set,qtiaudio,feature_pal_hidl,true)
+endif
+
 ifeq ($(AUDIO_FEATURE_ENABLE_BT_A2DP_LPI),true)
     $(call soong_config_set,qtiaudio,feature_bt_a2dp_lpi,true)
 endif
